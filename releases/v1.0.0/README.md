@@ -2,14 +2,14 @@
 
 - Version: `v1.0.0`
 - Publish Date: `2026-03-24`
-- Status: First and currently only published app release
+- Status: Legacy release (**Superseded by `v1.1.0`**)
 
 ## Downloads
 
 | Installer | Download |
 |-----------|----------|
-| `setup.exe` (Recommended) | [⬇ Download setup.exe](https://github.com/muaadh-hasan/YT-M-downloader-setup/raw/main/releases/v1.0.0/setup.exe) |
-| `UYT Downloader.msi` | [⬇ Download UYT Downloader.msi](https://github.com/muaadh-hasan/YT-M-downloader-setup/raw/main/releases/v1.0.0/UYT%20Downloader.msi) |
+| `setup.exe` | [⬇ Download setup.exe](https://github.com/moaath-rahabi/YT-M-downloader-setup/raw/main/releases/v1.0.0/setup.exe) |
+| `UYT Downloader.msi` | [⬇ Download UYT Downloader.msi](https://github.com/moaath-rahabi/YT-M-downloader-setup/raw/main/releases/v1.0.0/UYT%20Downloader.msi) |
 
 ## Highlights
 
@@ -17,4 +17,3 @@
 - GUI workflow with URL, type, profile, path, log mode, and subtitle options
 - Built-in **Run Setup** and **Save Defaults** actions
 - Dark mode support and output panel controls
-
